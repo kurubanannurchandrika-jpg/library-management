@@ -3,7 +3,7 @@ Library Management System
 
 A console-based Library Management System developed using Java. This project uses the Java Collections Framework to manage books and members and file handling to store data permanently.
 
-🚀 Features
+ Features
 Add Books: Add books with ISBN, title, and author.
 Add Members: Register library members with unique IDs.
 Search Books: Search books by title or author (case-insensitive).
@@ -162,7 +162,7 @@ Implement object-oriented programming concepts.
 Build a menu-driven Java application.
 👨‍💻 Author
 
-Your Name
+K.N.Chandrika
 
 GitHub: https://github.com/YOUR_USERNAME
 
